@@ -1,0 +1,4 @@
+interface:
+  display_name: "旅行归档"
+  short_description: "整理旅行自述、逐日经历、花销、决策、对话与知识专题，支持本地和 Git 归档"
+  default_prompt: "用 $travel-archive 整理这趟旅行，沿用已确认的保存位置，列出需要我确认的细节。"
